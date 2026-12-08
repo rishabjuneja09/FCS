@@ -1,0 +1,68 @@
+PROGRAM 3:
+Title of program: Directory-Oriented Commands in Linux (cd, pwd and mkdir)
+Aim
+To study and execute directory-oriented Linux commands, including pwd, cd and mkdir, and understand their commonly used options for displaying the current directory, navigating between directories, creating directories and setting directory permissions.
+Theory
+Linux directories form a tree. pwd identifies the current path, cd navigates it, and mkdir creates directories; options add path and permission controls.
+1. Creating the Experiment3 working directory
+The cd command changes the current folder. The mkdir -p command creates the requested directory and any missing parent directories. The pwd command shows the absolute path of the current folder. A dedicated directory named Experiment3 was made for this practical.
+cd ~/FCS
+mkdir -p Experiment3
+cd Experiment3
+pwd
+
+ 
+
+2. Displaying directory paths and creating directories
+pwd -L and pwd -P show logical and physical paths. mkdir -v reports creation, -p handles parent paths, and ls -la includes hidden entries.
+pwd -L
+pwd -P
+mkdir -v TestFolder
+mkdir -pv ParentFolder/ChildFolder
+ls -la
+ 
+
+3. Navigating through directories using cd
+cd enters a child, cd .. moves up, and cd - returns to the prior location. An absolute path and pwd help confirm navigation.
+cd ParentFolder/ChildFolder
+pwd
+cd ..
+pwd
+cd -
+pwd
+cd ~/FCS/Experiment3
+pwd
+
+ 
+
+
+4. Creating directories with specified permissions
+mkdir -m assigns permissions when creating a directory. Mode 755 allows owner write access and grants read/execute to others; 700 restricts access to the owner.
+mkdir -m 755 PermissionFolder
+mkdir -m 700 PrivateFolder
+ls -ld PermissionFolder PrivateFolder
+pwd
+
+ 
+
+5. Verifying the directory structure and permissions
+find can filter directory searches by type and depth. ls -ld shows the created directories and their permissions.
+find . -maxdepth 3 -type d -print
+ls -ld TestFolder ParentFolder ParentFolder/ChildFolder PermissionFolder PrivateFolder
+
+ 
+Steps
+1. Changed to the FCS directory, created Experiment3 and verified the working directory using pwd.
+2. Used pwd -L and pwd -P to display the logical and physical working directory paths.
+3. Created TestFolder using mkdir -v and created ParentFolder/ChildFolder using mkdir -pv.
+4. Used ls -la to inspect the directory entries.
+5. Navigated into the nested directory using cd, moved to its parent using cd .., and switched to the previous directory using cd -.
+6. Returned to the Experiment3 directory using its absolute path and verified the location using pwd.
+7. Created PermissionFolder with mode 755 and PrivateFolder with mode 700 using mkdir -m.
+8. Verified directory permissions using ls -ld.
+9. Displayed the directory hierarchy using find and checked the final directory permissions.
+Program Output
+The directory-oriented Linux commands executed successfully. The Experiment3 working directory was created and verified using pwd. The pwd -L and pwd -P options displayed the logical and physical paths. The mkdir command created individual and nested directories using the -v and -p options. The cd command was used to navigate into child directories, move to a parent directory and return to the previous directory. Directories were also created with permission modes 755 and 700 using mkdir -m. The find and ls -ld commands verified the directory structure and permissions.
+Result
+Successfully executed and studied the Linux directory-oriented commands pwd, cd and mkdir, including their options for displaying directory paths, navigating the directory hierarchy, creating nested directories and assigning directory permissions.
+
