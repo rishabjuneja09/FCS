@@ -1,0 +1,16 @@
+Program 13:
+
+Title of program: System Performance Monitoring: top, htop, vmstat, iostat and free
+
+1.  CPU and process monitoring using top
+top displays processes and system activity. %CPU shows CPU use, %MEM shows memory share, and load averages describe runnable or uninterruptible tasks. Press P to sort by CPU, M by memory and q to quit.
+Output:
+ 
+Press P to sort by CPU, M by memory and q to quit.
+2. Memory and disk activity: free and vmstat
+free -h shows memory and swap usage. vmstat 1 5 prints 5 reports at 1-second intervals. In the output the CPU is almost idle (id ≈ 100), there is no swapping (si = so = 0) and no process is blocked (b = 0); the bo column (blocks written) shows the small amount of disk writing. vmstat -s gives the totals (total/used/free/active memory).
+ 
+
+3. Running processes, load and disk statistics: ps, /proc, iostat, htop
+ps -o pid,ppid,stat,%cpu,%mem,etime,comm lists chosen columns for chosen processes (STAT R = running, S = sleeping), and --sort=-%cpu sorts by CPU use (highest first). /proc/loadavg gives the load average and the number of running processes, and /proc/diskstats holds the raw disk counters of the vda disk (reads/writes completed, sectors and time) from which iostat calculates its report.
+iostat (package sysstat) and htop (an improved, coloured and mouse-friendly version of top) are installed on Ubuntu with sudo apt install sysstat htop; they were not available on the machine used here, and the screenshot shows that (“htop / iostat are not installed on this machine”). Their usage: iostat -x 1 3 for extended disk statistics, and htop to open the interactive mo

@@ -1,0 +1,23 @@
+Program 9:
+Title of program: GitHub Repository Creation and Local-Remote Synchronisation
+
+1. Creating a repository on GitHub
+GitHub is a web service that hosts remote Git repositories. Steps: (1) Sign in to github.com (create a free account if required). (2) Click “+” → “New repository”. (3) Give the repository name (e.g. FoCS-Practical), choose Public/Private, optionally add a README and click “Create repository”. (4) Copy the repository URL (https://github.com/<username>/FoCS-Practical.git). (5) For authentication while pushing, use a Personal Access Token (Settings → Developer settings) in place of the password, or an SSH key.
+2. Connecting local and remote repositories
+Note: the practical machine used for this file has no access to github.com, so the remote repository is a local bare repository (remote_github.git) that behaves exactly like the GitHub remote. To use GitHub, only the remote address changes to the GitHub URL.
+1. git init --bare remote_github.git
+Creates the central (remote) repository, which has no working directory.
+2. git clone <url> local_repo
+Copies a remote repository to the local machine. The remote is automatically named “origin”. git remote -v lists the remotes (for an existing local repository: git remote add origin <url>).
+
+ 
+
+3. git branch -M main
+Renames the current branch to main.
+4. git push -u origin main
+Uploads the local commits to the remote; -u links the local branch with origin/main so later only git push is needed.
+
+
+ 
+3. Synchronising: push, fetch and pull
+A second clone (teammate_repo) represents another user. The teammate commits a new file notes.txt and pushes it. In the original repository, git fetch origin downloads the new commits without merging them, and git pull origin main downloads and merges them (a fast-forward). After the pull, ls shows the new notes.txt file and git log --oneline shows both commits – the local and the remote repositories are synchronised.

@@ -1,0 +1,47 @@
+Program 12:
+Title of program: Virtualization and Virtual Machines
+
+1. Concept of Virtualization
+
+Virtualization is a technology that allows us to create multiple virtual computers on a single physical computer. It uses software called a hypervisor to share the hardware resources such as CPU, RAM, storage and network among different virtual machines.
+A Virtual Machine (VM) is a software-based computer that works like a real computer. It has its own operating system, memory, storage and applications. Each virtual machine works independently from other virtual machines.
+
+Types of Virtualization:
+
+1.	Hardware Virtualization: Allows multiple operating systems to run on the same physical computer.
+2.	Server Virtualization: Divides one physical server into multiple virtual servers.
+3.	Storage Virtualization: Combines storage resources into a single storage system.
+4.	Network Virtualization: Creates virtual networks using physical network resources.
+
+Hypervisor: A hypervisor is software that creates and manages virtual machines. Examples include Oracle VirtualBox, VMware and Microsoft Hyper-V.
+
+2. Creating and Using a Virtual Machine
+
+A Virtual Machine can be created using software such as Oracle VirtualBox or VMware.
+
+Steps to Create a Virtual Machine:
+1.	Download and install Oracle VirtualBox on the computer.
+2.	Open VirtualBox and click on the New option.
+3.	Enter a suitable name for the virtual machine.
+4.	Select the operating system type and version.
+5.	Allocate RAM according to system requirements.
+6.	Create a virtual hard disk for storing files and the operating system.
+7.	Select the required disk size and finish the setup.
+8.	Attach an operating system ISO file to the virtual machine.
+9.	Click on Start to begin the operating system installation.
+10.	After installation, the virtual machine can be used like a normal computer.
+
+Uses of Virtual Machines:
+•	Running different operating systems on one computer.
+•	Testing software and applications.
+•	Practising Linux commands.
+•	Learning networking and system administration.
+•	Creating a safe environment for programming practice.
+3. Checking virtualization from the Linux terminal
+1. systemd-detect-virt
+•	Tells whether the system runs inside a virtual environment and which technology is used (here “docker”, a container running in a virtual machine).
+2. lscpu | grep -E 'Hypervisor vendor|Virtualization type'
+•	Shows that the CPU is virtualised: the hypervisor vendor is KVM and the virtualization type is “full”.
+3. grep -c -E 'vmx|svm' /proc/cpuinfo
+•	Counts the CPUs that expose the hardware-virtualization flags (vmx = Intel VT-x, svm = AMD-V); 0 here because this guest does not expose them (so a further VM cannot be started inside it), whereas a physical PC with virtualization enabled in BIOS shows a non-zero number. The ‘hypervisor’ flag in /proc/cpuinfo shows that the machine itself is a guest.
+

@@ -1,0 +1,59 @@
+Program 11:
+Title of program: Creation and configuration of cloud virtual machines
+Introduction
+
+Cloud computing is a technology that provides computing resources such as storage, memory, processing power and software through the internet. Instead of purchasing and maintaining physical computers, users can access virtual computing resources from cloud service providers.
+A Virtual Machine (VM) is a software-based computer that works like a physical computer. It has its own operating system, memory, storage and processing resources. Cloud Virtual Machines allow users to create and manage computers without purchasing physical hardware.
+Popular cloud platforms such as Microsoft Azure, Amazon Web Services (AWS) and Google Cloud provide services to create and configure virtual machines according to user requirements.
+
+Theory
+
+A Cloud Virtual Machine is created using virtualization technology. Virtualization allows multiple virtual computers to run on a single physical server. Each virtual machine works independently and can run its own operating system and applications.
+Cloud service providers offer different configurations for virtual machines, such as CPU cores, RAM, storage capacity and operating system. Users can select these resources according to their needs.
+For example, Microsoft Azure provides a Virtual Machine service where users can create Windows or Linux-based virtual computers. These machines can be accessed remotely through an internet connection.
+
+Main Components of a Cloud Virtual Machine:
+
+1.	Operating System: Software such as Windows or Linux that manages the virtual machine.
+2.	CPU: Performs calculations and executes instructions.
+3.	RAM: Temporarily stores data required by running applications.
+4.	Storage: Stores the operating system, files and applications.
+5.	Network: Allows the virtual machine to communicate over the internet.
+6.	IP Address: Helps identify and access the virtual machine over a network.
+
+Tools Required
+
+•	Microsoft Azure Cloud Platform.
+•	Internet connection.
+•	Microsoft account.
+•	Web browser such as Google Chrome or Microsoft Edge.
+
+Procedure
+
+1.	Open the Microsoft Azure Portal by visiting https://portal.azure.com.
+2.	Sign in using your Microsoft account.
+3.	Select Create a Resource from the dashboard.
+4.	Search for Virtual Machine and select it.
+5.	Choose the subscription, resource group and region.
+6.	Enter a suitable name for the virtual machine.
+7.	Select an operating system such as Windows or Linux.
+8.	Choose the required virtual machine size, RAM and CPU configuration.
+9.	Configure the administrator username and password.
+10.	Review the network and storage settings.
+11.	Click on Review + Create and then select Create.
+12.	After deployment, open the virtual machine dashboard to check its status and configuration.
+
+Configuration
+After creating the virtual machine, the following settings can be configured:
+•	Operating System: Windows or Linux.
+•	Processor: According to the selected VM size.
+•	Memory: According to the selected configuration.
+•	Storage: Required disk capacity.
+•	Network: Virtual network and IP address.
+•	Security: Administrator credentials and access permissions.
+
+Conclusion
+In this practical, we studied the creation and configuration of a Cloud Virtual Machine using Microsoft Azure. We understood how to select an operating system, configure memory, CPU, storage and networking resources. Cloud Virtual Machines provide flexible, scalable and cost-effective computing resources without requiring physical computers.
+
+
+ 

@@ -1,0 +1,42 @@
+Program 8:
+Title of program: Basic Linux Command-line Operations and Getting Help
+
+1. File management and directory navigation
+1. mkdir Project && cd Project
+Creates a working directory and enters it.
+2. touch a.txt b.txt c.log
+Creates empty files; echo 'Linux is fun' > a.txt writes text into a file (> overwrites, >> appends).
+3. ls -l, ls -a
+Long listing and listing including hidden files.
+4. stat -c, wc, file
+stat -c '%n %s %A' prints name, size and permissions; wc prints lines, words and bytes (1 3 13); file tells the type of the file (ASCII text).
+
+ 
+5. cp a.txt d.txt
+Copies a file.
+6. mv b.txt Beta.txt
+Renames a file.
+7. ln -s a.txt link_to_a
+Creates a symbolic link (shortcut); ls -l shows it as “link_to_a -> a.txt”.
+8. rm c.log
+Deletes a file.
+
+9. find . -name '*.txt'
+Searches for files by name. grep -n 'Linux' *.txt searches for text inside files and shows file name and line number.
+10. chmod 600 d.txt
+Changes permissions: read and write for the owner only (rw-------).
+
+ 
+
+2. Viewing files and obtaining help from the terminal
+11. cat, less, head, tail
+View the contents of a file (full, page by page, first lines, last lines) – see Program 2.
+12. command --help
+Prints the options of a command (ls --help, cp --help, mv --help).
+13. man command
+Opens the manual page of the command (man cp); use the arrow keys and q to quit. Related: whatis, apropos keyword and info command. Manual pages are not installed in the minimal image used for these runs, so the --help option was used.
+14. type -a / help
+type -a ls shows where the command is found; help pwd gives the help of a shell built-in command.
+ 
+
+ 

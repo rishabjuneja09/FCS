@@ -1,0 +1,100 @@
+PROGRAM 4:
+Title of program: Basic and User Status Commands in Linux
+Aim
+To study and execute basic Linux user-status and system-information commands, inspect user privileges and sessions, use built-in help and manual pages, view command history, and understand safe usage information for system operation commands.
+Theory
+Linux utilities report user identity, sessions, terminal, system, memory, date, and calendar details. sudo and su run authorized commands with elevated privileges; help, history, and man provide command guidance. reboot restarts the system, while clear resets the visible terminal.
+1. Creating the Experiment4 working directory
+The cd command changes the current folder. The mkdir -p command creates the requested directory if it does not already exist. The pwd command shows the absolute path of the current folder. A dedicated directory named Experiment4 was made for this practical.
+cd ~/FCS
+mkdir -p Experiment4
+cd Experiment4
+pwd
+
+ 
+2. Checking user identity and terminal session
+whoami identifies the effective user; id reports user and group IDs; who lists sessions; tty identifies the connected terminal.
+whoami
+id
+who
+tty
+
+ 
+
+3. Displaying system and memory information
+uname reports kernel details, hostname the network name, free -h memory and swap, and date the current time.
+uname
+uname -a
+hostname
+free -h
+date
+ 
+
+4. Displaying uptime, date and calendar
+uptime reports runtime, logged-in users, and load averages. date and cal show current time and calendar information.
+uptime
+date
+cal
+cal 11 2026
+
+ 
+
+5. Using administrative privileges and su help
+sudo runs authorized commands with elevated privileges, and sudo -l lists allowed commands. su --help describes user-switching options.
+sudo whoami
+sudo -l
+su --help
+ 
+
+6. Switching user for a command and using built-in help
+The sudo su -c command runs a single command through the su utility with elevated privileges; here, whoami showed root. help provides documentation for shell built-ins. The help cd command shows the syntax, description and options of the cd built-in.
+sudo su -c whoami
+help cd
+ 
+
+7. Viewing command history and history help
+history lists recent shell commands; a number limits the list. help history explains the built-in, and head -15 shortens its displayed help.
+history 5
+help history | head -15
+ 
+Figure 7: Displaying the five most recent commands and the first 15 lines of history help.
+8. Reading manual pages using man
+man opens the manual page for a command. A manual page commonly includes the command name, synopsis, description and available options. The man date command opens the manual page for the date utility. The q key exits the manual viewer and returns to the terminal.
+man date
+ 
+Figure 8: Viewing the date command manual page.
+
+After reviewing the manual page, the q key was pressed to exit the viewer.
+ 
+Figure 9: Returning to the terminal after exiting the date manual page.
+9. Viewing system operation command options
+reboot --help shows restart options without restarting. clear clears the screen; clear --help may return a usage message because clear has no such option.
+reboot --help
+clear --help
+ 
+Figure 10: Displaying reboot options and the usage response returned by clear --help.
+10. Clearing the terminal and checking recent history
+clear affects only the visible screen. history | tail -5 confirms the command remains in shell history.
+clear
+history | tail -5
+ 
+Figure 11: Verifying the clear command through the five most recent shell history entries.
+Steps
+1. Created the Experiment4 working directory and verified its path using pwd.
+2. Used whoami and id to inspect the current user and group information.
+3. Executed who to check logged-in sessions and tty to identify the current terminal device.
+4. Used uname, uname -a and hostname to display operating-system and host information.
+5. Used free -h to inspect memory and swap usage.
+6. Displayed system uptime, the current date and calendars using uptime, date and cal.
+7. Used sudo whoami and sudo -l to inspect elevated command execution and available sudo privileges.
+8. Viewed the su command usage and executed a single command through sudo su -c.
+9. Used help cd and help history to view shell built-in documentation.
+10. Displayed recent commands using history 5 and history | tail -5.
+11. Opened the date manual page using man date and exited using q.
+12. Viewed reboot and clear usage information without restarting the virtual machine, then executed clear.
+Program Output
+The commands executed and displayed the requested user and system information. whoami displayed the current username, id displayed UID, GID and group memberships, and tty displayed the terminal device. The who command produced no session rows in the current environment. uname and hostname displayed kernel and host details, free -h displayed memory and swap usage, and uptime, date and cal displayed system running time and calendar information. sudo whoami and sudo su -c whoami demonstrated elevated command execution. The help, history and man commands displayed command documentation and recent command history. The reboot --help command displayed reboot options without restarting the system. The clear command cleared the terminal display.
+Result
+Successfully executed and studied basic Linux user-status and system-information commands, user privilege commands, help and history utilities, manual pages, and safe command usage information for reboot and clear.
+
+ 

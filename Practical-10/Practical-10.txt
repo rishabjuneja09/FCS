@@ -1,0 +1,56 @@
+Program 10:
+Title of program: Cloud Computing Concepts: Service and Deployment Models
+
+Cloud computing is a technology that allows users to store, manage, and access data and applications over the internet instead of using their own computers or local servers. It provides services like storage, networking, databases, and software whenever required. Examples include Google Drive, Microsoft Azure, and Amazon Web Services (AWS).
+
+1. Service Models of Cloud Computing
+
+Cloud computing has three main service models:
+
+A. Infrastructure as a Service (IaaS)
+•	Provides virtual machines, storage, and networking over the internet.
+•	Users can manage operating systems and applications.
+•	Example: Amazon Web Services (AWS), Microsoft Azure.
+
+B. Platform as a Service (PaaS)
+•	Provides a platform to develop, test, and run applications.
+•	Developers do not need to manage hardware or operating systems.
+•	Example: Google App Engine, Heroku.
+
+C. Software as a Service (SaaS)
+•	Provides ready-to-use software through the internet.
+•	Users can access applications using a web browser.
+•	Example: Gmail, Google Docs, Microsoft 365.
+
+2. Deployment Models of Cloud Computing
+
+There are four main deployment models:
+
+A. Public Cloud: Services are provided over the internet and shared among multiple users. Example: AWS.
+
+B. Private Cloud: Cloud infrastructure is used by a single organization. It provides better control and privacy.
+
+C. Hybrid Cloud: It is a combination of public and private clouds. It allows organizations to use both environments.
+
+D. Community Cloud: Cloud infrastructure is shared by organizations having similar requirements, such as security and policies.
+
+3. Advantages of Cloud Computing
+1.	Reduces the cost of hardware and maintenance.
+2.	Provides access to data from anywhere.
+3.	Offers flexible storage and computing resources.
+4.	Makes data backup and recovery easier.
+5.	Supports easy sharing and collaboration.
+
+4. Applications of Cloud Computing
+•	Online file storage and sharing.
+•	Online education and virtual classrooms.
+•	Website and application hosting.
+•	Online banking and business services.
+•	Data backup and recovery.
+
+Conclusion:
+
+Cloud computing makes data storage and software access easier, faster, and more flexible. Its service models (IaaS, PaaS, SaaS) and deployment models (Public, Private, Hybrid, and Community) help individuals and organizations choose services according to their needs.
+
+
+ 
